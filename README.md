@@ -1,10 +1,10 @@
-# 🪐 Classificação de Planetas — Olimpíada de IA
+# Classificação de Planetas — Olimpíada de IA
 
 Projeto desenvolvido para a Olimpíada de IA, com o objetivo de classificar planetas desconhecidos em 5 categorias com base em dados coletados por sensores espaciais.
 
 ---
 
-## 🎯 Problema
+## Problema
 
 No cenário fictício da competição, cadetes da Academia Espacial coletaram dados de planetas desconhecidos. A missão era treinar um modelo de Machine Learning capaz de classificar corretamente cada planeta em uma das 5 classes:
 
@@ -18,7 +18,7 @@ No cenário fictício da competição, cadetes da Academia Espacial coletaram da
 
 ---
 
-## 📊 Dados
+## Dados
 
 - **Treino:** 10.500 instâncias com 13 features + target
 - **Teste:** 4.500 instâncias sem target (para predição)
@@ -39,7 +39,7 @@ No cenário fictício da competição, cadetes da Academia Espacial coletaram da
 
 ---
 
-## 🤖 Modelo
+## Modelo
 
 Foram utilizados dois scripts:
 
@@ -91,7 +91,7 @@ Foi utilizado o **F1 Score macro**, que trata todas as classes igualmente indepe
 
 ---
 
-## ▶️ Como executar
+## Como executar
 
 ```bash
 # Instalar dependências
